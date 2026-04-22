@@ -1,0 +1,7 @@
+.env
+frontend/dist
+node_modules
+frontend/node_modules
+server.out.log
+server.err.log
+storage/chat-log.jsonl
